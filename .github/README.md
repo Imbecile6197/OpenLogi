@@ -1,13 +1,11 @@
-# OpenLogi česky (archivováno)
+# OpenLogi – české překlady
 
-Tento fork projektu [AprilNEA/OpenLogi](https://github.com/AprilNEA/OpenLogi) už se nevyvíjí. **Používejte oficiální OpenLogi**, které je česky a umí párovat přes přijímač Logi Bolt i Unifying.
+Fork projektu [AprilNEA/OpenLogi](https://github.com/AprilNEA/OpenLogi), který slouží k posílání českých překladů do oficiální verze. Změny se odsud posílají jako pull requesty do AprilNEA/OpenLogi; samotnou aplikaci instalujte vždy z oficiálního projektu.
 
-## Co se dostalo do oficiální verze
+## Příspěvky do oficiální verze
 
-- Česká lokalizace celého rozhraní ([#1669](https://github.com/AprilNEA/OpenLogi/pull/1669), doplněná v [#1728](https://github.com/AprilNEA/OpenLogi/pull/1728), [#1850](https://github.com/AprilNEA/OpenLogi/pull/1850) a [#2034](https://github.com/AprilNEA/OpenLogi/pull/2034)).
+- Česká lokalizace celého rozhraní ([#1669](https://github.com/AprilNEA/OpenLogi/pull/1669)), průběžně doplňovaná v [#1728](https://github.com/AprilNEA/OpenLogi/pull/1728), [#1850](https://github.com/AprilNEA/OpenLogi/pull/1850), [#2034](https://github.com/AprilNEA/OpenLogi/pull/2034) a [#2557](https://github.com/AprilNEA/OpenLogi/pull/2557).
 - Oprava přetékajícího přepínače „Spravovat toto zařízení“ u delších překladů ([#1670](https://github.com/AprilNEA/OpenLogi/pull/1670)).
-
-Párování spustíte tlačítkem **Přidat zařízení** na obrazovce Zařízení. Otevře výběr přijímače Bolt nebo Unifying.
 
 ## Instalace na Fedoru
 
@@ -18,6 +16,6 @@ sudo dnf install ./openlogi-v*-linux-amd64.rpm
 systemctl --user enable --now openlogi-agent.service
 ```
 
-Jazyk se nastaví automaticky podle systému, případně ručně v **Nastavení → Vzhled → Jazyk → Čeština**.
+Jazyk se nastaví automaticky podle systému, případně ručně v **Nastavení → Vzhled → Jazyk → Čeština**. Párování spustíte tlačítkem **Přidat zařízení** na obrazovce Zařízení.
 
-Starší balíčky tohoto forku zůstávají ke stažení v [Releases](https://github.com/Imbecile6197/OpenLogi/releases).
+Starší české balíčky z doby, kdy se aplikace stavěla z tohoto forku, zůstávají ke stažení v [Releases](https://github.com/Imbecile6197/OpenLogi/releases).
